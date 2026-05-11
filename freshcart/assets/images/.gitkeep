@@ -1,0 +1,3 @@
+Product images load from Unsplash CDN URLs in the database.
+You can replace any image URL in admin > Products with your own local image
+(e.g. assets/images/apple.jpg) once you place files here.
